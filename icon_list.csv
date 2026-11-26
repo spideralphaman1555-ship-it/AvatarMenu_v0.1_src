@@ -1,0 +1,308 @@
+ID,model,nama_permainan,nama_texture_icon
+0,cj,Carl Johnson,carl_johnson_icon
+1,truth,Nexus,nexus_icon
+2,maccer,Z,z_icon
+3,andre,Darklops Zero,darklops_zero_icon
+4,bbthin,Ginga,ginga_icon
+5,bb,Ginga Strium,ginga_strium_icon
+6,emmet,Agul,agul_icon
+7,male01,Imitation Gaia,imitation_gaia_icon
+8,janitor,Orb,orb_icon
+9,bfori,Yukino Shichido,yukino_shichido_icon
+10,bfost,Hoshino Takanashi,hoshino_takanashi_icon
+11,vbfycrp,Mother of Ultra Mantle,mother_of_ultra_mantle_icon
+12,bfyri,Nonomi Izayoi,nonomi_izayoi_icon
+13,bfyst,Mika Misono,mika_misono_icon
+14,bmori,Cosmos Eclipse Mode,cosmos_eclipse_mode_icon
+15,bmost,Reiga,reiga_icon
+16,bmyap,The Next Junis,the_next_junis_icon
+17,bmybu,Zearth,zearth_icon
+18,bmybe,Justice,justice_icon
+19,bmydj,Tiga Dark,tiga_dark_icon
+20,bmyri,Evil Tiga,evil_tiga_icon
+21,bmycr,Decker,decker_icon
+22,bmyst,Reimon,reimon_icon
+23,wmybmx,X,x_icon
+24,wbdyg1,Joneus,joneus_icon
+25,wbdyg2,Terranoid,terranoid_icon
+26,wmybp,Reimon Burst Mode,reimon_burst_mode_icon
+27,wmycon,Cosmos Future Mode,cosmos_future_mode_icon
+28,bmydrug,Chaos Ultraman,chaos_ultraman_icon
+29,wmydrug,Shadow,shadow_icon
+30,hmydrug,Trigger Dark,trigger_dark_icon
+31,dwfolc,Aru Rikuhachima,aru_rikuhachima_icon
+32,dwmolc1,Tiga Blast,tiga_blast_icon
+33,dwmolc2,Gaia V1,gaia_v1_icon
+34,dwmylc1,Luna Miracle Zero,luna_miracle_zero_icon
+35,hmogar,Mephisto,mephisto_icon
+36,wmygol1,Tiga Power Type,tiga_power_type_icon
+37,wmygol2,Tiga Tornado,tiga_tornado_icon
+38,hfori,Kurosaki Koyuki,kurosaki_koyuki_icon
+39,hfost,Koharu Shimoe,koharu_shimoe_icon
+40,hfyri,Wakamo Kosaka,wakamo_kosaka_icon
+41,hfyst,Saori Joumae,saori_joumae_icon
+42,jethro,Gaia,gaia_icon
+43,hmori,Ultraman,ultraman_icon
+44,hmost,Ultra Seven,ultra_seven_icon
+45,hmybe,Tiga Sky Type,tiga_sky_type_icon
+46,hmyri,Dyna Miracle Type,dyna_miracle_type_icon
+47,hmycr,Cosmos Corona Mode,cosmos_corona_mode_icon
+48,hmyst,Gaia SV,gaia_sv_icon
+49,omokung,Imitation Ultraman,imitation_ultraman_icon
+50,wmymech,Tregear Early Style,tregear_early_style_icon
+51,bmymoun,Rosso,rosso_icon
+52,wmymoun,Blu,blu_icon
+53,ofori,Rio Tsukatsuki,rio_tsukatsuki_icon
+54,ofost,Momoi Saiba,momoi_saiba_icon
+55,ofyri,Noa Ushio,noa_ushio_icon
+56,ofyst,Toki Asuma,toki_asuma_icon
+57,omori,Belial Early Style,belial_early_style_icon
+58,omost,Trigger,trigger_icon
+59,omyri,Agul V1,agul_v1_icon
+60,omyst,Mebius Burning Brave,mebius_burning_brave_icon
+61,wmyplt,Mebius Mantle,mebius_mantle_icon
+62,wmopj,King,king_icon
+63,bfypro,Cameara,cameara_icon
+64,hfypro,Hanako Urawa,hanako_urawa_icon
+65,kendl,Yuuka Hayase,yuuka_hayase_icon
+66,bmypol1,80,80_icon
+67,bmypol2,Legend,legend_icon
+68,wmoprea,Saga,saga_icon
+69,sbfyst,Ayane Okusora,ayane_okusora_icon
+70,wmosci,Omega Void,omega_void_icon
+71,wmysgrd,Ace,ace_icon
+72,swmyhp1,Zero Darkness,zero_darkness_icon
+73,swmyhp2,Zero Beyond,zero_beyond_icon
+75,swfopro,Ako Amau,ako_amau_icon
+76,wfystew,Hikari Tachibana,hikari_tachibana_icon
+77,swmotr1,Leo Mantle,leo_mantle_icon
+78,wmotr1,Jack,jack_icon
+79,bmotr1,Zoffy,zoffy_icon
+80,vbmybox,Titas,titas_icon
+81,vwmybox,Z Beta Smash,z_beta_smash_icon
+82,vhmyelv,Justice Crusher Mode,justice_crusher_mode_icon
+83,vbmyelv,Dark Mebius,dark_mebius_icon
+84,vimyelv,Ultraman Mantle,ultraman_mantle_icon
+85,vwfypro,Mutsuki Asagi,mutsuki_asagi_icon
+86,ryder3,Dyna Strong Type,dyna_strong_type_icon
+87,vwfyst1,Stripper,stripper_87_icon
+88,wfori,Carmeara,carmeara_icon
+89,wfost,Haruna Kurodate,haruna_kurodate_icon
+90,wfyjg,Sumire Otohana,sumire_otohana_icon
+91,wfyri,Seia Yurizono,seia_yurizono_icon
+92,wfyro,Rollerskater,rollerskater_92_icon
+93,wfyst,Atsuko Hakari,atsuko_hakari_icon
+94,wmori,Strong Corona Zero,strong_corona_zero_icon
+95,wmost,Nexus Junis,nexus_junis_icon
+96,wmyjg,Mebius Infinity,mebius_infinity_icon
+97,wmylg,Cosmos Space Corona Mode,cosmos_space_corona_mode_icon
+98,wmyri,Ultra Seven Mantle,ultra_seven_mantle_icon
+99,wmyro,Rollerskater,rollerskater_99_icon
+100,wmycr,Kyrieloid,kyrieloid_icon
+101,wmyst,Mebius Brave,mebius_brave_icon
+102,ballas1,Chaosroid U,chaosroid_u_icon
+103,ballas2,Chaosroid S,chaosroid_s_icon
+104,ballas3,Chaosroid T,chaosroid_t_icon
+105,fam1,Noa,noa_icon
+106,fam2,Glitter Tiga,glitter_tiga_icon
+107,fam3,Mebius Phoenix Brave,mebius_phoenix_brave_icon
+108,lsv1,lsv1,lsv1_icon
+109,lsv2,Orb Spacium Zeperion,orb_spacium_zeperion_icon
+110,lsv3,Imitation Dyna,imitation_dyna_icon
+111,maffa,Tregear,tregear_icon
+112,maffb,Gigi,gigi_icon
+113,mafboss,Evil Trigger,evil_trigger_icon
+114,vla1,Blazar,blazar_icon
+115,vla2,Trigger Truth,trigger_truth_icon
+116,vla3,Decker Miracle Type,decker_miracle_type_icon
+117,triada,Z Alpha Edge,z_alpha_edge_icon
+118,triadb,Trigger Power Type,trigger_power_type_icon
+119,sindaco,Orb Dark,orb_dark_icon
+120,triboss,Regulos,regulos_icon
+121,dnb1,Kaiser Darkness,kaiser_darkness_icon
+122,dnb2,Orb Thunder Breaster,orb_thunder_breaster_icon
+123,dnb3,Geed Dandit Truth,geed_dandit_truth_icon
+124,vmaff1,Darrgon,darrgon_icon
+125,vmaff2,Hudram,hudram_icon
+126,vmaff3,Ultroid Zero,ultroid_zero_icon
+127,vmaff4,Imitation Agul,imitation_agul_icon
+128,dnmylc,Victory,victory_icon
+129,dnfolc1,Azusa Shirasu,azusa_shirasu_icon
+130,dnfolc2,Karin Kakudate,karin_kakudate_icon
+131,dnfylc,Shiroko Sunaookami,shiroko_sunaookami_icon
+132,dnmolc1,Agul SV,agul_sv_icon
+133,dnmolc2,Gaia SSV,gaia_ssv_icon
+134,sbmotr2,Gaia V3,gaia_v3_icon
+135,swmotr2,Agul V3,agul_v3_icon
+136,sbmytr3,Waroga,waroga_icon
+137,swmotr3,Ultimate Zero,ultimate_zero_icon
+138,wfybe,Hina Sorasaki Swimsuit,hina_sorasaki_swimsuit_icon
+139,bfybe,Izumi Shishidou Swimsuit,izumi_shishidou_swimsuit_icon
+140,hfybe,Koharu Shimoe Swimsuit,koharu_shimoe_swimsuit_icon
+141,sofybu,Sora,sora_icon
+142,sbmyst,Absolute Dyna,absolute_dyna_icon
+143,sbmycr,Orb Zeperion Solgent,orb_zeperion_solgent_icon
+144,bmycg,Blazar Fidran Armor,blazar_fidran_armor_icon
+145,wfycrk,Hiyori Tsuchinaga,hiyori_tsuchinaga_icon
+146,hmycm,Exceed X,exceed_x_icon
+147,wmybu,Geed Mugen Crosser,geed_mugen_crosser_icon
+148,bfybu,Hina Sorasaki,hina_sorasaki_icon
+149,smokev,Hunter Knight Tsurugi,hunter_knight_tsurugi_icon
+150,wfybu,Grigio,grigio_icon
+151,dwfylc1,Arisu Tendo,arisu_tendo_icon
+152,wfypro,Kazusa Kyouyama,kazusa_kyouyama_icon
+153,wmyconb,Arc,arc_icon
+154,wmybe,Dark Mephisto Zwei,dark_mephisto_zwei_icon
+155,wmypizz,Zero Wild Burst,zero_wild_burst_icon
+156,bmobar,Shining Zero,shining_zero_icon
+157,cwfyhb,Misaki Imashino,misaki_imashino_icon
+158,cwmofr,Imitation Gaia V2,imitation_gaia_v2_icon
+159,cwmohb1,Orb Burnmite,orb_burnmite_icon
+160,cwmohb2,Geed Solid Burning,geed_solid_burning_icon
+161,cwmyfr,Chaos Ultraman Calamity,chaos_ultraman_calamity_icon
+162,cwmyhb1,Dark Faust,dark_faust_icon
+163,bmyboun,Ruebe,ruebe_icon
+164,wmyboun,Geed Galaxy Rising,geed_galaxy_rising_icon
+165,wmomib,Ultraseven X,ultraseven_x_icon
+166,bmymib,Ultraseven 21,ultraseven_21_icon
+167,wmybell,Taiga Photon Earth,taiga_photon_earth_icon
+168,bmochil,Z Delta Rise Claw,z_delta_rise_claw_icon
+169,sofyri,Kisaki Ryuuge,kisaki_ryuuge_icon
+170,somyst,Geed Acro Smasher,geed_acro_smasher_icon
+171,vwmybjd,Z Deathcium Claw,z_deathcium_claw_icon
+172,vwfycrp,Casino croupier,casino_croupier_icon
+173,sfr1,Absolute Diavolo,absolute_diavolo_icon
+174,sfr2,Absolute Titan,absolute_titan_icon
+175,sfr3,Absolute Soldier,absolute_soldier_icon
+176,bmybar,Rosso Wind,rosso_wind_icon
+177,wmybar,Blu Ground,blu_ground_icon
+178,wfysex,Whore,whore_icon
+179,wmyammo,Victory Knight,victory_knight_icon
+180,bmytatt,Geed Tetrite Cross,geed_tetrite_cross_icon
+181,vwmycr,Nexus Junis Blue,nexus_junis_blue_icon
+182,vbmocd,Ginga Victory,ginga_victory_icon
+183,vbmycr,Rosso Aqua,rosso_aqua_icon
+184,vhmycr,Blu Flame,blu_flame_icon
+185,sbmyri,Rosso Ground,rosso_ground_icon
+186,somyri,Blu Wind,blu_wind_icon
+187,somybu,Trigger Sky Type,trigger_sky_type_icon
+188,swmyst,Decker Dynamic Type,decker_dynamic_type_icon
+189,wmyva,Decker Strong Type,decker_strong_type_icon
+190,copgrl3,Miyako Tsukiyuki,miyako_tsukiyuki_icon
+191,gungrl3,Kayoko Onikata,kayoko_onikata_icon
+192,mecgrl3,Rabu Komakaze,rabu_komakaze_icon
+193,nurgrl3,Serina Sumi,serina_sumi_icon
+194,crogrl3,Asuna Ichinose,asuna_ichinose_icon
+195,gangrl3,Nagisa Kirifuji,nagisa_kirifuji_icon
+196,cwfofr,Maki Konuri Camp,maki_konuri_camp_icon
+197,cwfohb,Kurumi Takakura,kurumi_takakura_icon
+198,cwfyfr1,Hasumi Hanekawa,hasumi_hanekawa_icon
+199,cwfyfr2,Izuna Kuda,izuna_kuda_icon
+200,cwmyhb2,Father of Ultra,father_of_ultra_icon
+201,dwfylc2,Natsu Yutori,natsu_yutori_icon
+202,dwmylc2,Glitter Trigger Eternity,glitter_trigger_eternity_icon
+203,omykara,Astra,astra_icon
+204,wmykara,Leo,leo_icon
+205,wfyburg,Fuuka Aikiyo,fuuka_aikiyo_icon
+206,vwmycd,Orb Spacium Schtrom,orb_spacium_schtrom_icon
+207,vhfypro,Hifumi Ajitani,hifumi_ajitani_icon
+208,suzie,Xenon,xenon_icon
+209,omonood,Orb Hurricane Slash,orb_hurricane_slash_icon
+210,omoboat,Orb Emerium Slugger,orb_emerium_slugger_icon
+211,wfyclot,Arona,arona_icon
+212,vwmotr1,Geed Magnificent,geed_magnificent_icon
+213,vwmotr2,Geed Photon Knight,geed_photon_knight_icon
+214,vwfywai,Plana,plana_icon
+215,sbfori,Kei Tendo,kei_tendo_icon
+216,swfyri,Niko Yoshino,niko_yoshino_icon
+217,wmyclot,Orb Lighting Attacker,orb_lighting_attacker_icon
+218,sbfost,Mother of Ultra,mother_of_ultra_icon
+219,sbfyri,Dinas,dinas_icon
+220,sbmocd,Z Gamma Future,z_gamma_future_icon
+221,sbmori,Z Sigma Breaster,z_sigma_breaster_icon
+222,sbmost,The Next Anphans,the_next_anphans_icon
+223,shmycr,Gruebe,gruebe_icon
+224,sofori,Mari Iochi,mari_iochi_icon
+225,sofost,Eri Shirao,eri_shirao_icon
+226,sofyst,Kokona Sunohara,kokona_sunohara_icon
+227,somobu,Orb Origin The First,orb_origin_the_first_icon
+228,somori,Orb Trinity,orb_trinity_icon
+229,somost,Geed Ultimate Final,geed_ultimate_final_icon
+230,swmotr5,Ultinoid Zagi,ultinoid_zagi_icon
+231,swfori,Marina Ikekura,marina_ikekura_icon
+232,swfost,Tsurugi Kenzaki,tsurugi_kenzaki_icon
+233,swfyst,Midori Saiba,midori_saiba_icon
+234,swmocd,X Cyber Gomora Armor,x_cyber_gomora_armor_icon
+235,swmori,Geed Royal Megamaster,geed_royal_megamaster_icon
+236,swmost,Ultimate Shining Zero,ultimate_shining_zero_icon
+237,shfypro,Miyu Kasumizawa,miyu_kasumizawa_icon
+238,sbfypro,Nozomi Tachibana,nozomi_tachibana_icon
+239,swmotr4,Kaiser Belial,kaiser_belial_icon
+240,swmyri,Geed Darkness,geed_darkness_icon
+241,smyst,Fuma,fuma_icon
+242,smyst2,Geed Tri Slugger,geed_tri_slugger_icon
+243,sfypro,Iori Shiromi,iori_shiromi_icon
+244,vbfyst2,Stripper,stripper_244_icon
+245,vbfypro,Prostitute,prostitute_icon
+246,vhfyst3,Stripper,stripper_246_icon
+247,bikera,X Darkness,x_darkness_icon
+248,bikerb,Orb Darkness,orb_darkness_icon
+249,bmypimp,Imitation Mebius,imitation_mebius_icon
+250,swmycr,Jugglus Juggler,jugglus_juggler_icon
+251,wfylg,Lifeguard,lifeguard_icon
+252,wmyva2,Naked Valet,naked_valet_icon
+253,bmosec,Taro Mantle,taro_mantle_icon
+254,bikdrug,Zamsher,zamsher_icon
+255,wmych,Chauffeur,chauffeur_icon
+256,sbfystr,Stripper,stripper_256_icon
+257,swfystr,Stripper,stripper_257_icon
+258,heck1,Heckler,heckler_258_icon
+259,heck2,Heckler,heckler_259_icon
+260,bmycon,Dyna Dynamic Type,dyna_dynamic_type_icon
+261,wmycd1,Cab driver,cab_driver_261_icon
+262,bmocd,Cab driver,cab_driver_262_icon
+263,vwfywa2,Kikyou Kiryuu,kikyou_kiryuu_icon
+264,wmoice,Mebius,mebius_icon
+265,tenpen,Dark Zagi,dark_zagi_icon
+266,pulaski,Belial,belial_icon
+267,Hernandez,Dark Mephisto,dark_mephisto_icon
+268,dwayne,Ribut,ribut_icon
+269,smoke,Hikari,hikari_icon
+270,sweet,Tiga,tiga_icon
+271,ryder,Dyna,dyna_icon
+272,forelli,Alien Rayblood,alien_rayblood_icon
+273,tbone,Absolute Tartarus,absolute_tartarus_icon
+274,laemt1,Zoffy Mantle,zoffy_mantle_icon
+275,lvemt1,Jack Mantle,jack_mantle_icon
+276,sfemt1,Ace Mantle,ace_mantle_icon
+277,lafd1,LS Firefighter,ls_firefighter_icon
+278,lvfd1,LV Firefighter,lv_firefighter_icon
+279,sffd1,SF Firefighter,sf_firefighter_icon
+280,lapd1,LS Police Officer,ls_police_officer_icon
+281,sfpd1,SF Police Officer,sf_police_officer_icon
+282,lvpd1,LV Police Officer,lv_police_officer_icon
+283,csher,County Sheriff,county_sheriff_icon
+284,lapdm1,LSPD Motorbike Cop,lspd_motorbike_cop_icon
+285,swat,S.W.A.T.,s_w_a_t_icon
+286,fbi,Federal Agent,federal_agent_icon
+287,army,San Andreas Army,san_andreas_army_icon
+288,dsher,Desert Sheriff,desert_sheriff_icon
+289,zero,Zero,zero_289_icon
+290,rose,Max,max_icon
+291,paul,Taiga,taiga_icon
+292,cesar,Cosmos,cosmos_icon
+293,ogloc,Geed,geed_icon
+294,wuzimu,Zero,zero_294_icon
+295,torino,Taro,taro_icon
+296,jizzy,Jizzy B.,jizzy_b_icon
+297,maddogg,Neos,neos_icon
+298,cat,Shiroko Sunaookami Terror,shiroko_sunaookami_terror_icon
+299,claude,Omega,omega_icon
+308,uxbsk04,Ren Senjyu,ren_senjyu_icon
+309,uxbsk05,Kyrieloid II,kyrieloid_ii_icon
+310,uxbsk06,Nexus Anphans PS2,nexus_anphans_ps2_icon
+311,uxbsk07,Nexus Junis PS2,nexus_junis_ps2_icon
+312,uxbsk08,Noa PS2,noa_ps2_icon
+313,uxbsk09,Saki Sorai,saki_sorai_icon
+314,uxbsk10,Kazuki Komon,kazuki_komon_icon
+-,-,(blank/belum ada),sample
